@@ -1,5 +1,3 @@
-# Installing Saber
-
 Saber supports the following platforms:
 
 ## Android
