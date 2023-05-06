@@ -1,5 +1,3 @@
-# About Saber
-
 Saber is a cross-platform handwritten note-taking app developed using [Flutter](https://github.com/flutter/flutter)
 
 The project is in active development and features are subject to change, this wiki will be updated to reflect changes made to the app.
