@@ -18,4 +18,4 @@ Saber currently supports the following platforms:
 If you wish to install the application for your respective platfrom, please refer to the Installation page.
 
 
-#### This wiki is a work in progress as of the latest commit
+**This wiki is a work in progress as of the latest commit**
