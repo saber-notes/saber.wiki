@@ -34,21 +34,21 @@ Toggle the legibility the font.
 # 3.0 Writing Settings
 
 
-# 3.1 GrayScale Colouring
+## 3.1 GrayScale Colouring
 Used in e-ink displays, reduces options for colours.
 
 # 3.2 Draw and Hold for a line
 Can change the time before a line is straightened from regular, slow and off.
 
-# 3.3 Maximum Image Size 
+## 3.3 Maximum Image Size 
 Images larger than this setting are compressed. Increase for higher quality images.
 
-# 3.4 Auto-Clear Whiteboard
+## 3.4 Auto-Clear Whiteboard
 
-# 3.5 Auto-Disable the Whiteboard
+## 3.5 Auto-Disable the Whiteboard
 Switches back to the last used pen after the eraser is lifted.
 
-# 3.6 Hide the finder drawing toggle
+## 3.6 Hide the finder drawing toggle
 Cannot change the settings in the editor to allow for finger drawing
  
 </details>
