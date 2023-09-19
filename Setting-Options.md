@@ -37,7 +37,7 @@ Toggle the legibility the font.
 ## 3.1 GrayScale Colouring
 Used in e-ink displays, reduces options for colours.
 
-# 3.2 Draw and Hold for a line
+#3 3.2 Draw and Hold for a line
 Can change the time before a line is straightened from regular, slow and off.
 
 ## 3.3 Maximum Image Size 
