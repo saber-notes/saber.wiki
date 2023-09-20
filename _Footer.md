@@ -1,7 +1,1 @@
-Welcome to the Saber Wiki.
-
-Use the sidebar to navigate to the appropriate area of information.
-
-Contributing Guidelines: 
-
-1......
+Use the sidebar to navigate to the appropriate area of information. To ask a question or seek help, ask in the discussions tab. To report a bug or request a feature, open a new issue.
