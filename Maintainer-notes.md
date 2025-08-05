@@ -53,5 +53,5 @@ Aside from the normal steps, you also need to update:
 - `CFBundleLocalizations` in `macos/Runner/Info.plist`
 - `android/app/src/main/res/xml/locales_config.xml`
 - `lib/data/locales.dart`
-- `README.md` above in the "Translating" section.
+- [`Translating.md`](https://github.com/saber-notes/saber/wiki/Translating)'s list of languages
 - and run `dart scripts/translate_changelogs.dart` to translate the changelog.
