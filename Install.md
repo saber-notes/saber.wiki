@@ -34,3 +34,10 @@ If you get missing dll errors, make sure you have [Visual C++ Redistributable](h
 #### iOS and macOS
 
 Download Saber on the [App Store][app_store].
+
+
+[app_store]: https://apps.apple.com/us/app/saber/id1671523739
+[f-droid]: https://f-droid.org/packages/com.adilhanney.saber/
+[flathub]: https://flathub.org/apps/details/com.adilhanney.saber
+[google_play]: https://play.google.com/store/apps/details?id=com.adilhanney.saber
+[snap]: https://snapcraft.io/saber
