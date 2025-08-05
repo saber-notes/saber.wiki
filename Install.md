@@ -40,4 +40,5 @@ Download Saber on the [App Store][app_store].
 [f-droid]: https://f-droid.org/packages/com.adilhanney.saber/
 [flathub]: https://flathub.org/apps/details/com.adilhanney.saber
 [google_play]: https://play.google.com/store/apps/details?id=com.adilhanney.saber
+[releases]: https://github.com/saber-notes/saber/releases
 [snap]: https://snapcraft.io/saber
