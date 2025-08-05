@@ -34,8 +34,8 @@ Install Flutter either by:
   curl -s https://raw.githubusercontent.com/adil192/adil192-linux/main/bootstrap/install_flutter.sh | bash
   ```
 
-  > [!IMPORTANT]  
-  > Always exercise caution when running scripts from the internet. This script should be fairly easy to understand if you're familiar with linux, but if you're unsure, follow the official instructions instead.
+> [!IMPORTANT]
+> Always exercise caution when running scripts from the internet. This script should be fairly easy to understand if you're familiar with linux, but if you're unsure, follow the official instructions instead.
 
 ### 2. Install Rust
 
