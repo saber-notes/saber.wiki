@@ -1,5 +1,3 @@
-# Install Saber
-
 ### Android
 
 There are a few options, in order of preference:

@@ -1,4 +1,4 @@
-# Build Saber
+You can either build Saber on your local computer, or use GitHub Actions to build it in the cloud.
 
 ## Build on GitHub
 
