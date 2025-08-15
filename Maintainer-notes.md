@@ -25,9 +25,7 @@ You should then run `./scripts/translate_changelogs.dart` to translate the chang
 
 ## Updating the app icons
 
-After updating the icons, run:
-- General: `dart run icons_launcher:create`
-- Flatpak icons: `cd assets/icon && ./resize-icon.sh`
+After updating the icons, run `./scripts/generate_icons.sh`.
 
 ## Updating the translations
 
