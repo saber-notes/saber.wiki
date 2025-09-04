@@ -22,6 +22,7 @@ Here is how to run a build through your web browser:
 ## Build locally
 
 You will need a computer and technical skills to build Saber yourself.
+If you encounter an issue, there may be a solution in [Troubleshooting](#Troubleshooting) below.
 
 ### 1. Install Flutter
 
@@ -103,3 +104,13 @@ flutter build macos
 
 If you don't have access to a Mac, use the GitHub Actions build as mentioned above.
 
+### Troubleshooting
+
+#### `Could NOT find JNI (missing: JAVA_INCLUDE_PATH JAVA_INCLUDE_PATH2)`
+
+The java packages from Fedora are missing some files. I recommend downloading the [openjdk](https://learn.microsoft.com/en-gb/java/openjdk/download) from Microsoft and replacing your existing java, e.g.:
+```bash
+sudo cp -r /home/ahann/Downloads/microsoft-jdk-21.0.8-linux-x64/jdk-21.0.8+9/* /usr/lib/jvm/java-21-openjdk/
+```
+
+Disclaimer: This is probably not best practice, but it's what I do.
