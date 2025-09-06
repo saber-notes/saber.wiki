@@ -114,3 +114,8 @@ sudo cp -r /home/ahann/Downloads/microsoft-jdk-21.0.8-linux-x64/jdk-21.0.8+9/* /
 ```
 
 Disclaimer: This is probably not best practice, but it's what I do.
+
+And add this to your `~/.bashrc` or `~/.zshrc`:
+```bash
+export JAVA_HOME="/usr/lib/jvm/java-21-openjdk"
+```
