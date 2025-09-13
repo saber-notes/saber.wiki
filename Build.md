@@ -77,6 +77,11 @@ More information on https://docs.flutter.dev/deployment/android#create-an-upload
 ./patches/remove_proprietary_dependencies.sh
 ```
 
+Prepare Rust for Android builds:
+```bash
+rustup target add armv7-linux-androideabi aarch64-linux-android x86_64-linux-android
+```
+
 Now run the build command:
 ```bash
 flutter build apk
