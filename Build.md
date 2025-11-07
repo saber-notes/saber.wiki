@@ -52,9 +52,9 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 Install the dependencies:
 ```bash
 # For Debian/Ubuntu...
-sudo apt install libsecret-1-dev libjsoncpp-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev webkit2gtk-4.1-dev
+sudo apt install libsecret-1-dev libjsoncpp-dev webkit2gtk-4.1-dev
 # Or for Fedora/RHEL...
-sudo dnf install libsecret-devel jsoncpp-devel gstreamer1-devel gstreamer1-plugins-base-devel webkit2gtk4.1-devel
+sudo dnf install libsecret-devel jsoncpp-devel webkit2gtk4.1-devel
 ```
 
 Then run the build command:
