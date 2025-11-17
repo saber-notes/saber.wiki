@@ -102,7 +102,7 @@ with [Inno Setup Compiler](https://jrsoftware.org/isinfo.php).
 
 Run the build command on a macOS computer:
 ```bash
-flutter build apk
+flutter build ipa
 # or
 flutter build macos
 ```
