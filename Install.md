@@ -20,6 +20,7 @@ Install the flatpak from [Flathub][flathub]: `flatpak install com.adilhanney.sab
 Option 2:
 Download `Saber-{version}-x86_64.AppImage` from the latest [Release][releases],
 make it executable with `chmod +x Saber-*-x86_64.AppImage`, then run it.
+The AppImage doesn't work on all systems especially Ubuntu-based distros, so I recommend the flatpak instead.
 
 Option 3:
 There's an unofficial [snap][snap] available thanks to @soumyaDghosh.
