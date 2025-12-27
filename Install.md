@@ -14,15 +14,19 @@ There are a few options, in order of preference:
 
 There are a few options, in order of preference:
 
-Option 1 (recommended):
-Install the flatpak from [Flathub][flathub]: `flatpak install com.adilhanney.saber`.
+**Option 1 (recommended):**
 
-Option 2:
+Install the flatpak from [Flathub][flathub]: Find Saber in your Linux app store or use this command: `flatpak install flathub com.adilhanney.saber`.
+
+**Option 2:**
+
 Download `Saber-{version}-x86_64.AppImage` from the latest [Release][releases],
 make it executable with `chmod +x Saber-*-x86_64.AppImage`, then run it.
+
 The AppImage doesn't work on all systems especially Ubuntu-based distros, so I recommend the flatpak instead.
 
-Option 3:
+**Option 3:**
+
 There's an unofficial [snap][snap] available thanks to @soumyaDghosh.
 `sudo snap install saber`
 
