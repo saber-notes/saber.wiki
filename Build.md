@@ -113,14 +113,12 @@ If you don't have access to a Mac, use the GitHub Actions build as mentioned abo
 
 #### `Could NOT find JNI (missing: JAVA_INCLUDE_PATH JAVA_INCLUDE_PATH2)`
 
-The java packages from Fedora are missing some files. I recommend downloading the [openjdk](https://learn.microsoft.com/en-gb/java/openjdk/download) from Microsoft and replacing your existing java, e.g.:
+Install the Java development package, e.g.
 ```bash
-sudo cp -r /home/ahann/Downloads/microsoft-jdk-21.0.8-linux-x64/jdk-21.0.8+9/* /usr/lib/jvm/java-21-openjdk/
+sudo dnf install java-latest-openjdk java-latest-openjdk-devel
 ```
-
-Disclaimer: This is probably not best practice, but it's what I do.
 
 And add this to your `~/.bashrc` or `~/.zshrc`:
 ```bash
-export JAVA_HOME="/usr/lib/jvm/java-21-openjdk"
+export JAVA_HOME="/usr/lib/jvm/java-latest-openjdk"
 ```
