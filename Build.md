@@ -54,7 +54,7 @@ Install the dependencies:
 # For Debian/Ubuntu...
 sudo apt install libsecret-1-dev libjsoncpp-dev webkit2gtk-4.1-dev
 # Or for Fedora/RHEL...
-sudo dnf install libsecret-devel jsoncpp-devel webkit2gtk4.1-devel
+sudo dnf install libsecret-devel jsoncpp-devel webkit2gtk4.1-devel libcurl-devel
 ```
 
 Then run the build command:
