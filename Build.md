@@ -122,3 +122,7 @@ And add this to your `~/.bashrc` or `~/.zshrc`:
 ```bash
 export JAVA_HOME="/usr/lib/jvm/java-latest-openjdk"
 ```
+
+#### file INSTALL cannot copy file "...." to "/usr/local/saber": Permission denied.
+
+Run `flutter clean` and build again
