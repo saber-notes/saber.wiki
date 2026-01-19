@@ -19,15 +19,6 @@ Saber is currently available in:
 - Chinese Simplified ([zh_Hans_CN](https://github.com/saber-notes/saber/blob/main/lib/i18n/strings_zh_Hans_CN.i18n.yaml))
 - Chinese Traditional ([zh_Hant_TW](https://github.com/saber-notes/saber/blob/main/lib/i18n/strings_zh_Hant_TW.i18n.yaml))
 
-## Weblate
-
-We may in the future use
-[Weblate](https://hosted.weblate.org/projects/saber-notes/saber/)
-to crowd-source translations without requiring contributors to
-manually edit yaml files or use git.
-
-I am currently experiencing some issues with integrating it. Any updates will be posted here.
-
 ## Adding missing translations
 
 Check [_missing_translations.yaml](https://github.com/saber-notes/saber/blob/main/lib/i18n/_missing_translations.yaml)
@@ -102,3 +93,11 @@ We have 3 formats for app store descriptions:
     ```html
     <p xml:lang="XX">Your translation</p>
     ```
+
+## Weblate
+
+We may in the future use
+[Weblate](https://hosted.weblate.org/projects/saber-notes/saber/)
+to let contributors submit translations more easily.
+
+I am currently experiencing some issues with integrating it. Any updates will be posted here.
