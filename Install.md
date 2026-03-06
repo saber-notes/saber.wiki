@@ -16,7 +16,9 @@ There are a few options, in order of preference:
 
 **Option 1 (recommended):**
 
-Install the flatpak from [Flathub][flathub]: Find Saber in your Linux app store or use this command: `flatpak install flathub com.adilhanney.saber`.
+Install the flatpak from [Flathub][flathub]:
+
+Find Saber in your Linux app store or use this command: `flatpak install flathub com.adilhanney.saber`.
 
 **Option 2:**
 
@@ -29,6 +31,8 @@ The AppImage doesn't work on all systems especially Ubuntu-based distros, so I r
 
 There's an unofficial [snap][snap] available thanks to @soumyaDghosh.
 `sudo snap install saber`
+
+However, the flatpak is preferred and usually more up-to-date than the snap.
 
 ### Windows
 
