@@ -32,7 +32,7 @@ The AppImage doesn't work on all systems especially Ubuntu-based distros, so I r
 There's an unofficial [snap][snap] available thanks to @soumyaDghosh.
 `sudo snap install saber`
 
-However, the flatpak is preferred and usually more up-to-date than the snap.
+However, it is very out of date. Prefer using the flatpak.
 
 ### Windows
 
