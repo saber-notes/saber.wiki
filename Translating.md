@@ -5,9 +5,11 @@ If you'd like to help out translating Saber, head to [Weblate](https://hosted.we
 [![Translation status](https://hosted.weblate.org/widget/saber-notes/multi-auto.svg)](https://hosted.weblate.org/engage/saber-notes/)
 
 <details>
-<summary>Want to contribute without Weblate?</summary>
+<summary>[DEPRECATED] Want to contribute without Weblate?</summary>
 
 These are the instructions from before we started using Weblate. You'll need a GitHub account to continue.
+
+**Please use Weblate if possible. The following method may be removed soon.**
 
 ## Adding missing translations
 
